@@ -105,30 +105,29 @@
         "steps": {
           "copy": {
             "title": "Copiar URL",
-            "descriptionDesktop": "Encuentra el video de Instagram que deseas y copia su URL desde la barra de direcciones o el menú para compartir",
-            "descriptionMobile": "Encuentra el video de Instagram que deseas y copia su URL"
+            "description": "Encuentra el video de Instagram que deseas y copia su URL desde la barra de direcciones o el menú para compartir"
           },
           "paste": {
             "title": "Pegar URL",
-            "descriptionDesktop": "Pega la URL copiada en el campo de entrada de nuestro descargador en la parte superior de esta página",
-            "descriptionMobile": "Pega la URL en el campo de entrada de nuestro descargador"
+            "description": "Pega la URL copiada en el campo de entrada de nuestro descargador en la parte superior de esta página"
           },
           "download": {
             "title": "Descargar",
-            "descriptionDesktop": "Haz clic en el botón de descarga y tu video se guardará directamente en tu dispositivo",
-            "descriptionMobile": "Haz clic en descargar y guarda el video en tu dispositivo"
+            "description": "Haz clic en el botón de descarga y tu video se guardará directamente en tu dispositivo"
           }
         },
         "ctaButton": "Pruébalo ahora"
       },
-      "testimonials": {
-        "title": "Con la confianza de miles",
-        "description": "Únete a miles de usuarios satisfechos que descargan videos de Instagram todos los días",
-        "stats": {
-          "downloads": "Descargas diarias",
-          "users": "Usuarios felices",
-          "rating": "Calificación de los usuarios"
-        }
+      "developer": {
+        "badge": "Desarrollador",
+        "title": "Hecho por Shuvo Ahmed",
+        "description": "Una herramienta gratuita de Shuvo Ahmed. Sin cuenta ni inicio de sesión: pega un enlace público de Instagram y descarga el reel, el vídeo o las fotos.",
+        "facts": {
+          "public": "Reels, vídeos y fotos públicos",
+          "carousel": "Carruseles de fotos con Download All"
+        },
+        "contact": "¿Preguntas? Escribe por Telegram",
+        "demoCaption": "La herramienta en el móvil"
       },
       "moreDownloaders": {
         "badge": "Más descargadores",

@@ -41,30 +41,29 @@
     "steps": {
       "copy": {
         "title": "Copier l'URL",
-        "descriptionDesktop": "Trouvez la vidéo Instagram que vous souhaitez et copiez son URL depuis la barre d'adresse ou le menu de partage",
-        "descriptionMobile": "Trouvez la vidéo Instagram que vous souhaitez et copiez son URL"
+        "description": "Trouvez la vidéo Instagram que vous souhaitez et copiez son URL depuis la barre d'adresse ou le menu de partage"
       },
       "paste": {
         "title": "Coller l'URL",
-        "descriptionDesktop": "Collez l'URL copiée dans le champ de saisie de notre téléchargeur en haut de cette page",
-        "descriptionMobile": "Collez l'URL dans le champ de saisie de notre téléchargeur"
+        "description": "Collez l'URL copiée dans le champ de saisie de notre téléchargeur en haut de cette page"
       },
       "download": {
         "title": "Télécharger",
-        "descriptionDesktop": "Cliquez sur le bouton de téléchargement et votre vidéo sera enregistrée directement sur votre appareil",
-        "descriptionMobile": "Cliquez sur télécharger et enregistrez la vidéo sur votre appareil"
+        "description": "Cliquez sur le bouton de téléchargement et votre vidéo sera enregistrée directement sur votre appareil"
       }
     },
     "ctaButton": "Essayez maintenant"
   },
-  "testimonials": {
-    "title": "La confiance de milliers d'utilisateurs",
-    "description": "Rejoignez des milliers d'utilisateurs satisfaits qui téléchargent des vidéos Instagram chaque jour",
-    "stats": {
-      "downloads": "Téléchargements quotidiens",
-      "users": "Utilisateurs satisfaits",
-      "rating": "Évaluation des utilisateurs"
-    }
+  "developer": {
+    "badge": "Développeur",
+    "title": "Créé par Shuvo Ahmed",
+    "description": "Un outil gratuit de Shuvo Ahmed. Sans compte ni connexion : collez un lien Instagram public et téléchargez le reel, la vidéo ou les photos.",
+    "facts": {
+      "public": "Reels, vidéos et photos publics",
+      "carousel": "Carrousels de photos avec Download All"
+    },
+    "contact": "Une question ? Écrivez sur Telegram",
+    "demoCaption": "L'outil sur mobile"
   },
   "moreDownloaders": {
     "badge": "Plus de téléchargeurs",

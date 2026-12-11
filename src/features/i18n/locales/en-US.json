@@ -105,30 +105,29 @@
         "steps": {
           "copy": {
             "title": "Copy URL",
-            "descriptionDesktop": "Find the Instagram video you want and copy its URL from the address bar or share menu",
-            "descriptionMobile": "Find the Instagram video you want and copy its URL"
+            "description": "Find the Instagram video you want and copy its URL from the address bar or share menu"
           },
           "paste": {
             "title": "Paste URL",
-            "descriptionDesktop": "Paste the copied URL into our downloader input field at the top of this page",
-            "descriptionMobile": "Paste the URL into our downloader input field"
+            "description": "Paste the copied URL into our downloader input field at the top of this page"
           },
           "download": {
             "title": "Download",
-            "descriptionDesktop": "Click the download button and your video will be saved directly to your device",
-            "descriptionMobile": "Click download and save the video to your device"
+            "description": "Click the download button and your video will be saved directly to your device"
           }
         },
         "ctaButton": "Try It Now"
       },
-      "testimonials": {
-        "title": "Trusted by Thousands",
-        "description": "Join thousands of satisfied users who download Instagram videos every day",
-        "stats": {
-          "downloads": "Daily Downloads",
-          "users": "Happy Users",
-          "rating": "User Rating"
-        }
+      "developer": {
+        "badge": "Developer",
+        "title": "Made by Shuvo Ahmed",
+        "description": "This is a free tool by Shuvo Ahmed. No account and no login: paste a public Instagram link and download the reel, video or photos.",
+        "facts": {
+          "public": "Public reels, videos and photo posts",
+          "carousel": "Multi-photo carousels, with Download All"
+        },
+        "contact": "Questions? Message on Telegram",
+        "demoCaption": "The tool on a phone"
       },
       "moreDownloaders": {
         "badge": "More Downloaders",

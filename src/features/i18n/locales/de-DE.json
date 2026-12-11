@@ -105,30 +105,29 @@
         "steps": {
           "copy": {
             "title": "URL kopieren",
-            "descriptionDesktop": "Finden Sie das gewünschte Instagram-Video und kopieren Sie dessen URL aus der Adressleiste oder dem Freigabemenü",
-            "descriptionMobile": "Finden Sie das gewünschte Instagram-Video und kopieren Sie dessen URL"
+            "description": "Finden Sie das gewünschte Instagram-Video und kopieren Sie dessen URL aus der Adressleiste oder dem Freigabemenü"
           },
           "paste": {
             "title": "URL einfügen",
-            "descriptionDesktop": "Fügen Sie die kopierte URL in das Eingabefeld unseres Downloaders oben auf dieser Seite ein",
-            "descriptionMobile": "Fügen Sie die URL in das Eingabefeld unseres Downloaders ein"
+            "description": "Fügen Sie die kopierte URL in das Eingabefeld unseres Downloaders oben auf dieser Seite ein"
           },
           "download": {
             "title": "Herunterladen",
-            "descriptionDesktop": "Klicken Sie auf die Schaltfläche „Herunterladen“, und Ihr Video wird direkt auf Ihrem Gerät gespeichert",
-            "descriptionMobile": "Klicken Sie auf „Herunterladen“ und speichern Sie das Video auf Ihrem Gerät"
+            "description": "Klicken Sie auf die Schaltfläche „Herunterladen“, und Ihr Video wird direkt auf Ihrem Gerät gespeichert"
           }
         },
         "ctaButton": "Jetzt ausprobieren"
       },
-      "testimonials": {
-        "title": "Tausenden vertraut",
-        "description": "Schließen Sie sich Tausenden zufriedener Benutzer an, die täglich Instagram-Videos herunterladen",
-        "stats": {
-          "downloads": "Tägliche Downloads",
-          "users": "Zufriedene Benutzer",
-          "rating": "Benutzerbewertung"
-        }
+      "developer": {
+        "badge": "Entwickler",
+        "title": "Von Shuvo Ahmed gemacht",
+        "description": "Ein kostenloses Tool von Shuvo Ahmed. Kein Konto, kein Login: öffentlichen Instagram-Link einfügen und Reel, Video oder Fotos herunterladen.",
+        "facts": {
+          "public": "Öffentliche Reels, Videos und Fotobeiträge",
+          "carousel": "Foto-Karussells mit Download All"
+        },
+        "contact": "Fragen? Schreib auf Telegram",
+        "demoCaption": "Das Tool auf dem Handy"
       },
       "moreDownloaders": {
         "badge": "Weitere Downloader",

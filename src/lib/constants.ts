@@ -2,7 +2,7 @@ export const homeSections = {
   hero: "hero",
   features: "features",
   howItWorks: "how-it-works",
-  testimonials: "testimonials",
+  developer: "developer",
   moreDownloaders: "more-downloaders",
   frequentlyAsked: "faq",
 } as const;
@@ -11,7 +11,7 @@ export const homeLinks = {
   hero: "#" + homeSections.hero,
   features: "#" + homeSections.features,
   howItWorks: "#" + homeSections.howItWorks,
-  testimonials: "#" + homeSections.testimonials,
+  developer: "#" + homeSections.developer,
   moreDownloaders: "#" + homeSections.moreDownloaders,
   frequentlyAsked: "#" + homeSections.frequentlyAsked,
 } as const;

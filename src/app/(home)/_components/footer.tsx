@@ -16,7 +16,7 @@ export function Footer() {
 
   return (
     <footer className="w-full">
-      <div className="rounded-t-[32px] border-t-2 border-[#2E1B33] bg-[#2E1B33] py-10 text-[#FBF8F1] dark:border-[#FBF8F1]/20">
+      <div className="rounded-t-[14px] border-t-2 border-[#2E1B33] bg-[#2E1B33] py-10 text-[#FBF8F1] dark:border-[#FBF8F1]/20">
         <div className="container mx-auto flex flex-col items-center justify-between gap-6 px-4 md:flex-row md:px-6">
           <div className="flex flex-col items-center gap-2.5 md:items-start">
             <LogoText className="text-[#FBF8F1]" />
@@ -37,10 +37,10 @@ export function Footer() {
             </p>
           </div>
           <nav className="flex items-center gap-6">
-            <a href="#" className={footerLinkClass}>
+            <a href="/terms" className={footerLinkClass}>
               {t("links.terms")}
             </a>
-            <a href="#" className={footerLinkClass}>
+            <a href="/privacy" className={footerLinkClass}>
               {t("links.privacy")}
             </a>
             <a

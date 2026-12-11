@@ -47,7 +47,7 @@ export function MoreDownloaders() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
-            <div className="shadow-hard-sm inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
+            <div className="inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}
             </div>
             <h2 className="text-4xl font-extrabold tracking-tight md:text-5xl">
@@ -63,13 +63,13 @@ export function MoreDownloaders() {
               const card = (
                 <>
                   {url === null && (
-                    <span className="shadow-hard-sm absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-3 py-0.5 font-label text-xs font-bold whitespace-nowrap text-white dark:border-[#FBF8F1]">
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-3 py-0.5 font-label text-xs font-bold whitespace-nowrap text-white dark:border-[#FBF8F1]">
                       {t("youAreHere")}
                     </span>
                   )}
                   <div
                     className={cn(
-                      "shadow-hard-sm flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-[#2E1B33] dark:border-[#FBF8F1]",
+                      "flex h-14 w-14 items-center justify-center rounded-xl border-2 border-[#2E1B33] dark:border-[#FBF8F1]",
                       chipClass
                     )}
                   >
@@ -85,7 +85,7 @@ export function MoreDownloaders() {
               );
 
               const cardClass =
-                "relative flex flex-col items-center space-y-3 rounded-[28px] border-2 border-[#F3E7D3] bg-white p-4 pt-6 shadow-hard-sm sm:p-6 sm:pt-8 dark:border-white/10 dark:bg-white/5";
+                "relative flex flex-col items-center space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 pt-6 sm:p-6 sm:pt-8 dark:border-white/10 dark:bg-white/5";
 
               return url === null ? (
                 <div
@@ -93,7 +93,7 @@ export function MoreDownloaders() {
                   aria-current="page"
                   className={cn(
                     cardClass,
-                    "shadow-[4px_4px_0_0_#FF2E7E] ring-2 ring-[#FF2E7E]"
+                    "ring-2 ring-[#FF2E7E]"
                   )}
                 >
                   {card}

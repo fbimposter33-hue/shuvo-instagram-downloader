@@ -93,11 +93,11 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  /* Goriber corners: 16px default, 20px medium, 28px cards */
-  --radius-sm: 1rem;
-  --radius-md: 1.25rem;
-  --radius-lg: 1.75rem;
-  --radius-xl: 2rem;
+  /* Corner scale kept small (audit-fix): cards 14px, controls 12px */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1rem;
 }
 
 :root {
@@ -198,12 +198,12 @@
 }
 
 @layer components {
-  /* Goriber card recipe: white surface, 2px pale outline, 28px corners */
+  /* Goriber card recipe: white surface, 2px pale outline, 14px corners */
   .card-goriber {
     background-color: #ffffff;
     color: #251b2d;
     border: 2px solid #f3e7d3;
-    border-radius: 28px;
+    border-radius: 14px;
   }
 }
 
@@ -246,22 +246,6 @@
   }
 }
 
-@layer utilities {
-  /* Dotted-paper backdrop in the ink tone (flips to Warm Snow in dark) */
-  .bg-dot-grid {
-    background-image: radial-gradient(
-      rgba(46, 27, 51, 0.1) 1.5px,
-      transparent 1.5px
-    );
-    background-size: 22px 22px;
-  }
-  .dark .bg-dot-grid {
-    background-image: radial-gradient(
-      rgba(251, 248, 241, 0.12) 1.5px,
-      transparent 1.5px
-    );
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,

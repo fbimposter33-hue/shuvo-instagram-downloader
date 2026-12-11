@@ -2,8 +2,6 @@ import React from "react";
 
 import { useTranslations } from "next-intl";
 
-import { Sparkle } from "lucide-react";
-
 /**
  * Pink ticker band under the header. Every item reuses an existing
  * string from the site's locales (feature card titles + the hero form
@@ -34,7 +32,7 @@ export function MarqueeBand() {
                 className="font-label flex items-center gap-6 pr-6 text-[13px] font-bold tracking-[0.14em] whitespace-nowrap text-white uppercase"
               >
                 {item}
-                <Sparkle className="h-3.5 w-3.5 fill-[#FFB020] text-[#FFB020]" />
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#FFB020]" />
               </span>
             ))}
           </div>

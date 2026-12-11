@@ -22,7 +22,7 @@ export function FrequentlyAsked() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-8 text-center">
           <div className="space-y-2">
-            <div className="shadow-hard-sm inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
+            <div className="inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}
             </div>
             <h2 className="text-4xl font-extrabold tracking-tight md:text-5xl">
@@ -35,9 +35,9 @@ export function FrequentlyAsked() {
 
           <div className="mx-auto grid w-full max-w-3xl grid-cols-1 gap-6">
             {/* General */}
-            <div className="rounded-[28px] border-2 border-[#F3E7D3] bg-white p-6 shadow-hard-sm sm:p-8 dark:border-white/10 dark:bg-white/5">
+            <div className="rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 dark:border-white/10 dark:bg-white/5">
               <h3 className="mb-4 flex items-center text-xl font-bold">
-                <div className="shadow-hard-sm mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-[#2E1B33] bg-[#FFF0F6] dark:border-[#FBF8F1] dark:bg-white/10">
+                <div className="mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-[#F3E7D3] bg-[#FFF0F6] dark:border-white/10 dark:bg-white/10">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"
@@ -87,9 +87,9 @@ export function FrequentlyAsked() {
             </div>
 
             {/* Technical */}
-            <div className="rounded-[28px] border-2 border-[#F3E7D3] bg-white p-6 shadow-hard-sm sm:p-8 dark:border-white/10 dark:bg-white/5">
+            <div className="rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 dark:border-white/10 dark:bg-white/5">
               <h3 className="mb-4 flex items-center text-xl font-bold">
-                <div className="shadow-hard-sm mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-[#2E1B33] bg-[#FFF0F6] dark:border-[#FBF8F1] dark:bg-white/10">
+                <div className="mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 border-[#F3E7D3] bg-[#FFF0F6] dark:border-white/10 dark:bg-white/10">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"
@@ -127,7 +127,7 @@ export function FrequentlyAsked() {
                 </AccordionItem>
                 <AccordionItem value="item-6" className="border-b">
                   <AccordionTrigger className="font-label py-4 text-left font-semibold hover:text-[#FF2E7E] hover:no-underline">
-                    {t("sections.technical.q2.trigger")}
+                    {t("sections.technical.q3.trigger")}
                   </AccordionTrigger>
                   <AccordionContent className="text-muted-foreground pb-4 text-start">
                     {t("sections.technical.q2.content")}
