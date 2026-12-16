@@ -313,7 +313,7 @@ export function InstagramForm(props: { className?: string }) {
           <Button
             disabled={isDisabled}
             type="submit"
-            className="sa-shine h-14 shrink-0 rounded-[14px] border-2 border-[#2E1B33] bg-[#FF2E7E] px-7 font-label text-base font-bold text-white shadow-[4px_4px_0_0_#2E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]"
+            className={`${isPending ? "sa-r4-busy " : ""}sa-shine h-14 shrink-0 rounded-[14px] border-2 border-[#2E1B33] bg-[#FF2E7E] px-7 font-label text-base font-bold text-white shadow-[4px_4px_0_0_#2E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]`}
           >
             {isPending ? (
               <Loader2 className="h-4 w-4 animate-spin" />
@@ -335,8 +335,22 @@ export function InstagramForm(props: { className?: string }) {
         )}
       </div>
 
+      {isPending && (
+        <div aria-hidden="true" className="mx-auto mt-4 w-full max-w-xl space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 text-left sm:p-5 dark:border-white/15 dark:bg-[#2E1B33]">
+          <div className="flex items-start gap-3">
+            <div className="sa-r4-skel h-20 w-20 shrink-0" />
+            <div className="flex-1 space-y-2 pt-1">
+              <div className="sa-r4-skel h-4 w-11/12" />
+              <div className="sa-r4-skel h-4 w-3/5" />
+            </div>
+          </div>
+          <div className="sa-r4-skel h-12 w-full" />
+          <div className="sa-r4-skel h-12 w-full" />
+        </div>
+      )}
+
       {result && (
-        <div className="sa-pop mx-auto mt-4 w-full max-w-xl space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 text-left sm:p-5 dark:border-white/15 dark:bg-[#2E1B33]">
+        <div className="sa-r4-handoff mx-auto mt-4 w-full max-w-xl space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 text-left sm:p-5 dark:border-white/15 dark:bg-[#2E1B33]">
           <div className="flex items-start gap-3">
             {result.thumbnail && (
               // eslint-disable-next-line @next/next/no-img-element
@@ -356,7 +370,8 @@ export function InstagramForm(props: { className?: string }) {
                 type="button"
                 onClick={downloadAll}
                 disabled={!!downloadAllProgress}
-                className="shadow-hard h-12 w-full rounded-[14px] border-2 border-[#2E1B33] bg-[#00A878] font-label text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#00A878] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]"
+                style={downloadAllProgress ? ({ "--sa-r4-p": `${Math.round((downloadAllProgress.current / downloadAllProgress.total) * 100)}%` } as React.CSSProperties) : undefined}
+                className={`${downloadAllProgress ? "sa-r4-progress-real " : ""}shadow-hard h-12 w-full rounded-[14px] border-2 border-[#2E1B33] bg-[#00A878] font-label text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#00A878] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]`}
               >
                 {downloadAllProgress ? (
                   <Loader2 className="h-4 w-4 animate-spin" />
