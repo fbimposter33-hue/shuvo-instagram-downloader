@@ -20,7 +20,7 @@ export function HowItWorks() {
   return (
     <section data-sa-reveal
       id={homeSections.howItWorks}
-      className="w-full scroll-mt-12 py-12 md:py-24"
+      className="w-full scroll-mt-12 py-12 md:py-24 lg:py-16"
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-8 text-center">
@@ -36,7 +36,7 @@ export function HowItWorks() {
             </p>
           </div>
 
-          <div data-sa-stagger="pop" className="mx-auto grid w-full max-w-4xl grid-cols-1 gap-4 text-left md:grid-cols-3 md:gap-6 md:text-center">
+          <div data-sa-stagger="pop" className="mx-auto grid w-full max-w-4xl grid-cols-1 lg:max-w-5xl gap-4 text-left md:grid-cols-3 md:gap-6 md:text-center">
             {steps.map(({ key, Icon }, index) => (
               <div
                 key={key}

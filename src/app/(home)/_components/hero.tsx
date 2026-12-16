@@ -23,7 +23,7 @@ export function Hero() {
   return (
     <section
       id={homeSections.hero}
-      className="relative w-full scroll-mt-16 overflow-hidden py-14 md:py-24 lg:py-28"
+      className="relative w-full scroll-mt-16 overflow-hidden py-14 md:py-24 lg:py-20"
     >
       <div className="relative container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center space-y-5 text-center">

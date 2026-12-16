@@ -12,7 +12,7 @@ export function Features() {
   return (
     <section data-sa-reveal
       id={homeSections.features}
-      className="w-full scroll-mt-12 py-12 md:py-24"
+      className="w-full scroll-mt-12 py-12 md:py-24 lg:py-16"
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
@@ -28,14 +28,18 @@ export function Features() {
             </p>
           </div>
 
-          <div data-sa-stagger="left" className="mt-8 w-full max-w-3xl rounded-[14px] border-2 border-[#F3E7D3] bg-white text-left dark:border-white/10 dark:bg-white/5">
+          <div data-sa-stagger="left" className="mt-8 grid w-full max-w-3xl rounded-[14px] lg:max-w-5xl lg:grid-cols-2 border-2 border-[#F3E7D3] bg-white text-left dark:border-white/10 dark:bg-white/5">
             {cardKeys.map((key, index) => (
               <div
                 key={key}
                 className={
-                  "flex flex-col gap-1 p-5 sm:flex-row sm:items-baseline sm:gap-6 sm:p-6" +
+                  "flex flex-col gap-1 p-5 sm:flex-row sm:items-baseline sm:gap-6 sm:p-6 lg:flex-col lg:items-start lg:gap-2 lg:p-7" +
                   (index > 0
                     ? " border-t-2 border-[#F3E7D3] dark:border-white/10"
+                    : "") +
+                  (index === 1 ? " lg:border-t-0" : "") +
+                  (index % 2 === 1
+                    ? " lg:border-l-2 lg:border-[#F3E7D3] dark:lg:border-white/10"
                     : "")
                 }
               >

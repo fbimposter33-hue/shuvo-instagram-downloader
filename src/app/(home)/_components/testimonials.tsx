@@ -19,9 +19,9 @@ export function Developer() {
   const t = useTranslations("pages.home.developer");
 
   return (
-    <section data-sa-reveal="wipe" id={homeSections.developer} className="w-full py-12 md:py-24">
+    <section data-sa-reveal="wipe" id={homeSections.developer} className="w-full py-12 md:py-24 lg:py-16">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-8 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 md:flex-row md:gap-10 dark:border-white/10 dark:bg-white/5">
+        <div className="mx-auto flex w-full max-w-4xl flex-col lg:max-w-5xl items-center gap-8 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 md:flex-row md:gap-10 dark:border-white/10 dark:bg-white/5">
           <div className="flex-1 text-center md:text-left">
             <div className="sa-badge-pop mb-3 inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}

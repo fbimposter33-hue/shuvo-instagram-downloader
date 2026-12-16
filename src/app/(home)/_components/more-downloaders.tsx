@@ -42,7 +42,7 @@ export function MoreDownloaders() {
   return (
     <section data-sa-reveal
       id={homeSections.moreDownloaders}
-      className="w-full scroll-mt-12 py-12 md:py-24"
+      className="w-full scroll-mt-12 py-12 md:py-24 lg:py-16"
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
@@ -58,7 +58,7 @@ export function MoreDownloaders() {
             </p>
           </div>
 
-          <div data-sa-stagger="pop" className="mt-8 grid w-full max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+          <div data-sa-stagger="pop" className="mt-8 grid w-full max-w-4xl grid-cols-1 lg:max-w-5xl gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {downloaders.map(({ key, url, Icon, chipClass }) => {
               const card = (
                 <>
@@ -75,7 +75,7 @@ export function MoreDownloaders() {
                   >
                     <Icon className="h-7 w-7 text-white" />
                   </div>
-                  <h3 className="text-base font-bold sm:text-lg">
+                  <h3 className="text-base font-bold whitespace-nowrap sm:text-lg lg:text-base xl:text-lg">
                     {t(`${key}.name`)}
                   </h3>
                   <p className="text-muted-foreground text-center text-sm">

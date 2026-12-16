@@ -17,7 +17,7 @@ export function FrequentlyAsked() {
   return (
     <section data-sa-reveal
       id={homeSections.frequentlyAsked}
-      className="w-full scroll-mt-12 py-12 md:py-24"
+      className="w-full scroll-mt-12 py-12 md:py-24 lg:py-16"
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-8 text-center">
@@ -33,7 +33,7 @@ export function FrequentlyAsked() {
             </p>
           </div>
 
-          <div data-sa-stagger="cycle" className="mx-auto grid w-full max-w-3xl grid-cols-1 gap-6">
+          <div data-sa-stagger="cycle" className="mx-auto grid w-full max-w-3xl grid-cols-1 items-start gap-6 lg:max-w-5xl lg:grid-cols-2">
             {/* General */}
             <div className="rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 dark:border-white/10 dark:bg-white/5">
               <h3 className="mb-4 flex items-center text-xl font-bold">
