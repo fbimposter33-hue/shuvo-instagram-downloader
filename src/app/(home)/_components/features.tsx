@@ -10,7 +10,7 @@ export function Features() {
   const t = useTranslations("pages.home.features");
 
   return (
-    <section
+    <section data-sa-reveal
       id={homeSections.features}
       className="w-full scroll-mt-12 py-12 md:py-24"
     >

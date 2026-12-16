@@ -34,7 +34,7 @@ const sections = [
 
 export default function PrivacyPage() {
   return (
-    <section className="w-full py-12 md:py-20">
+    <section data-sa-reveal className="w-full py-12 md:py-20">
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto w-full max-w-3xl rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 dark:border-white/10 dark:bg-white/5">
           <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">

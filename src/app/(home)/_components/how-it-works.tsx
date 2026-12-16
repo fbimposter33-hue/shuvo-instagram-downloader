@@ -18,7 +18,7 @@ export function HowItWorks() {
   const t = useTranslations("pages.home.howItWorks");
 
   return (
-    <section
+    <section data-sa-reveal
       id={homeSections.howItWorks}
       className="w-full scroll-mt-12 py-12 md:py-24"
     >

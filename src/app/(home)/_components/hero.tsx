@@ -69,7 +69,7 @@ export function Hero() {
               <span className="font-label text-muted-foreground text-sm font-semibold group-hover:underline">
                 {t("learnMore")}
               </span>
-              <span className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] transition-all duration-200 group-hover:-translate-y-0.5 dark:border-[#FBF8F1]">
+              <span className="sa-bob flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] transition-all duration-200 group-hover:-translate-y-0.5 dark:border-[#FBF8F1]">
                 <ArrowDown className="h-5 w-5 text-white" />
               </span>
             </a>

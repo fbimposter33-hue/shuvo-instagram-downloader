@@ -15,7 +15,7 @@ export function FrequentlyAsked() {
   const t = useTranslations("pages.home.frequentlyAsked");
 
   return (
-    <section
+    <section data-sa-reveal
       id={homeSections.frequentlyAsked}
       className="w-full scroll-mt-12 py-12 md:py-24"
     >

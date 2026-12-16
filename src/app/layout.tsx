@@ -10,6 +10,7 @@ import { LocaleProvider } from "@/features/i18n/locale-provider";
 import { ReactQueryProvider } from "@/features/react-query/react-query-provider";
 
 import { cn } from "@/lib/utils";
+import { AnimReveal } from "@/components/anim-reveal";
 import { siteMetadata } from "@/lib/site";
 import { getLocale, getMessages } from "next-intl/server";
 
@@ -53,6 +54,7 @@ export default async function RootLayout({
           <ThemeProvider>
             <ReactQueryProvider>
               {children}
+              <AnimReveal />
               <Toaster closeButton />
             </ReactQueryProvider>
           </ThemeProvider>

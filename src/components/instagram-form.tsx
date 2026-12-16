@@ -313,7 +313,7 @@ export function InstagramForm(props: { className?: string }) {
           <Button
             disabled={isDisabled}
             type="submit"
-            className="h-14 shrink-0 rounded-[14px] border-2 border-[#2E1B33] bg-[#FF2E7E] px-7 font-label text-base font-bold text-white shadow-[4px_4px_0_0_#2E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]"
+            className="sa-shine h-14 shrink-0 rounded-[14px] border-2 border-[#2E1B33] bg-[#FF2E7E] px-7 font-label text-base font-bold text-white shadow-[4px_4px_0_0_#2E1B33] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none disabled:opacity-60 dark:border-[#FBF8F1]"
           >
             {isPending ? (
               <Loader2 className="h-4 w-4 animate-spin" />
@@ -325,7 +325,7 @@ export function InstagramForm(props: { className?: string }) {
           </form>
         </Form>
         {isPending ? (
-          <p className="mt-3 text-center text-xs font-medium text-amber-600 dark:text-amber-400">
+          <p className="sa-rise mt-3 text-center text-xs font-medium text-amber-600 dark:text-amber-400">
             {t("fetching")}
           </p>
         ) : (
@@ -336,7 +336,7 @@ export function InstagramForm(props: { className?: string }) {
       </div>
 
       {result && (
-        <div className="mx-auto mt-4 w-full max-w-xl space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 text-left sm:p-5 dark:border-white/15 dark:bg-[#2E1B33]">
+        <div className="sa-pop mx-auto mt-4 w-full max-w-xl space-y-3 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-4 text-left sm:p-5 dark:border-white/15 dark:bg-[#2E1B33]">
           <div className="flex items-start gap-3">
             {result.thumbnail && (
               // eslint-disable-next-line @next/next/no-img-element

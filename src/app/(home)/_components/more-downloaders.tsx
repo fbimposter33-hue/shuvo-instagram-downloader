@@ -40,7 +40,7 @@ export function MoreDownloaders() {
   const t = useTranslations("pages.home.moreDownloaders");
 
   return (
-    <section
+    <section data-sa-reveal
       id={homeSections.moreDownloaders}
       className="w-full scroll-mt-12 py-12 md:py-24"
     >

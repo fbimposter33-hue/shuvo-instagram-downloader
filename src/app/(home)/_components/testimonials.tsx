@@ -19,7 +19,7 @@ export function Developer() {
   const t = useTranslations("pages.home.developer");
 
   return (
-    <section id={homeSections.developer} className="w-full py-12 md:py-24">
+    <section data-sa-reveal id={homeSections.developer} className="w-full py-12 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-8 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-6 sm:p-8 md:flex-row md:gap-10 dark:border-white/10 dark:bg-white/5">
           <div className="flex-1 text-center md:text-left">
