@@ -28,19 +28,16 @@ export function Hero() {
       <div className="relative container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center space-y-5 text-center">
           <div
-            className="animate-fade-up inline-block -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1.5 dark:border-[#FBF8F1]"
-            style={{ animationDelay: "0ms" }}
-          >
+            className="sa-hero-badge inline-block -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1.5 dark:border-[#FBF8F1]"
+            >
             <span className="font-label text-xs font-bold tracking-[0.18em] text-[#2E1B33] uppercase">
               {tSite("title")}
             </span>
           </div>
 
           <div
-            className="animate-fade-up max-w-4xl space-y-4 text-balance"
-            style={{ animationDelay: "80ms" }}
-          >
-            <h1 className="text-[clamp(2.75rem,7vw,4.375rem)] leading-[1.05] font-extrabold tracking-tight">
+            className="max-w-4xl space-y-4 text-balance">
+            <h1 className="sa-hero-title text-[clamp(2.75rem,7vw,4.375rem)] leading-[1.05] font-extrabold tracking-tight">
               {titleBefore}
               {titleAfter !== "" || title.includes(brand) ? (
                 <span className="bg-gradient-to-r from-[#FF2E7E] to-[#FF9A3D] bg-clip-text text-transparent">
@@ -49,19 +46,17 @@ export function Hero() {
               ) : null}
               {titleAfter}
             </h1>
-            <p className="text-ink-variant mx-auto max-w-[700px] text-lg md:text-xl dark:text-[#D9C8F5]">
+            <p className="sa-hero-sub text-ink-variant mx-auto max-w-[700px] text-lg md:text-xl dark:text-[#D9C8F5]">
               {t("description")}
             </p>
           </div>
 
           <div
-            className="animate-fade-up flex w-full justify-center"
-            style={{ animationDelay: "160ms" }}
-          >
+            className="sa-hero-form flex w-full justify-center">
             <InstagramForm className="max-w-2xl" />
           </div>
 
-          <div className="animate-fade-up mt-4" style={{ animationDelay: "240ms" }}>
+          <div className="sa-sticker mt-4" style={{ animationDelay: "1.3s" }}>
             <a
               href={homeLinks.howItWorks}
               className="group flex flex-col items-center gap-2"

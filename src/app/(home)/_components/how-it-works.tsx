@@ -25,10 +25,10 @@ export function HowItWorks() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-8 text-center">
           <div className="space-y-3">
-            <div className="inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
+            <div className="sa-badge-pop inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}
             </div>
-            <h2 className="text-4xl font-extrabold tracking-tight md:text-5xl">
+            <h2 className="sa-title text-4xl font-extrabold tracking-tight md:text-5xl">
               {t("title")}
             </h2>
             <p className="text-muted-foreground mx-auto max-w-[700px] md:text-xl">
@@ -36,13 +36,13 @@ export function HowItWorks() {
             </p>
           </div>
 
-          <div className="mx-auto grid w-full max-w-4xl grid-cols-1 gap-4 text-left md:grid-cols-3 md:gap-6 md:text-center">
+          <div data-sa-stagger="pop" className="mx-auto grid w-full max-w-4xl grid-cols-1 gap-4 text-left md:grid-cols-3 md:gap-6 md:text-center">
             {steps.map(({ key, Icon }, index) => (
               <div
                 key={key}
                 className="flex items-start gap-4 rounded-[14px] border-2 border-[#F3E7D3] bg-white p-5 md:flex-col md:items-center md:p-6 dark:border-white/10 dark:bg-white/5"
               >
-                <div className="flex h-11 w-11 shrink-0 rotate-3 items-center justify-center rounded-xl border-2 border-[#2E1B33] bg-[#FF2E7E] text-xl font-extrabold text-white dark:border-[#FBF8F1]">
+                <div className="sa-badge-pop flex h-11 w-11 shrink-0 rotate-3 items-center justify-center rounded-xl border-2 border-[#2E1B33] bg-[#FF2E7E] text-xl font-extrabold text-white dark:border-[#FBF8F1]">
                   {index + 1}
                 </div>
                 <div>
@@ -60,7 +60,7 @@ export function HowItWorks() {
 
           <div className="pt-2">
             <Button
-              className="shadow-hard h-12 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-8 font-label text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none dark:border-[#FBF8F1]"
+              className="sa-shine shadow-hard h-12 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-8 font-label text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FF2E7E] active:translate-y-0 active:shadow-none dark:border-[#FBF8F1]"
               asChild
             >
               <a href={homeLinks.hero}>{t("ctaButton")}</a>

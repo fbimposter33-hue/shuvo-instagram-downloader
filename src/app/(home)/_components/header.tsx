@@ -54,7 +54,7 @@ export function Header() {
   }, [isMobile, open]);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b-2 border-[#2E1B33]/10 bg-[#FBF8F1]/85 backdrop-blur-md dark:border-white/10 dark:bg-[#251B2D]/85">
+    <header className="sa-header-in sticky top-0 z-50 w-full border-b-2 border-[#2E1B33]/10 bg-[#FBF8F1]/85 backdrop-blur-md dark:border-white/10 dark:bg-[#251B2D]/85">
       <div className="container mx-auto flex h-[72px] items-center px-4">
         <div
           role="button"

@@ -50,6 +50,7 @@ export default async function RootLayout({
           balooDa2.className
         )}
       >
+        <div className="sa-intro" aria-hidden="true"><i /><i /><i /></div>
         <LocaleProvider locale={locale} messages={messages}>
           <ThemeProvider>
             <ReactQueryProvider>

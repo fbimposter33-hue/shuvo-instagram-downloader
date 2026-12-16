@@ -21,7 +21,7 @@ export function MarqueeBand() {
   return (
     <div
       aria-hidden="true"
-      className="overflow-hidden border-b-2 border-[#2E1B33] bg-[#FF2E7E] py-2.5"
+      className="sa-marquee-band overflow-hidden border-b-2 border-[#2E1B33] bg-[#FF2E7E] py-2.5"
     >
       <div className="animate-marquee flex w-max">
         {[0, 1].map((half) => (

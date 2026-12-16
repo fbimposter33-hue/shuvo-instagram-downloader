@@ -47,10 +47,10 @@ export function MoreDownloaders() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
-            <div className="inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
+            <div className="sa-badge-pop inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}
             </div>
-            <h2 className="text-4xl font-extrabold tracking-tight md:text-5xl">
+            <h2 className="sa-title text-4xl font-extrabold tracking-tight md:text-5xl">
               {t("title")}
             </h2>
             <p className="text-muted-foreground mx-auto max-w-[700px] md:text-xl">
@@ -58,12 +58,12 @@ export function MoreDownloaders() {
             </p>
           </div>
 
-          <div className="mt-8 grid w-full max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+          <div data-sa-stagger="pop" className="mt-8 grid w-full max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
             {downloaders.map(({ key, url, Icon, chipClass }) => {
               const card = (
                 <>
                   {url === null && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-3 py-0.5 font-label text-xs font-bold whitespace-nowrap text-white dark:border-[#FBF8F1]">
+                    <span className="sa-badge-pop absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 rounded-full border-2 border-[#2E1B33] bg-[#FF2E7E] px-3 py-0.5 font-label text-xs font-bold whitespace-nowrap text-white dark:border-[#FBF8F1]">
                       {t("youAreHere")}
                     </span>
                   )}
@@ -100,13 +100,14 @@ export function MoreDownloaders() {
                 </div>
               ) : (
                 <a
+                  data-sa-lift
                   key={key}
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={cn(
                     cardClass,
-                    "transition-all duration-300 hover:-translate-y-1.5 hover:-rotate-1 hover:shadow-hard"
+                    "hover:shadow-hard"
                   )}
                 >
                   {card}

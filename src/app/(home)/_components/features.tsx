@@ -17,10 +17,10 @@ export function Features() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
-            <div className="inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
+            <div className="sa-badge-pop inline-block -rotate-1 rounded-full border-2 border-[#2E1B33] bg-[#FFB020] px-4 py-1 font-label text-[13px] font-bold tracking-wide text-[#2E1B33] uppercase dark:border-[#FBF8F1]">
               {t("badge")}
             </div>
-            <h2 className="text-4xl font-extrabold tracking-tight md:text-5xl">
+            <h2 className="sa-title text-4xl font-extrabold tracking-tight md:text-5xl">
               {t("title")}
             </h2>
             <p className="text-muted-foreground mx-auto max-w-[700px] md:text-xl">
@@ -28,7 +28,7 @@ export function Features() {
             </p>
           </div>
 
-          <div className="mt-8 w-full max-w-3xl rounded-[14px] border-2 border-[#F3E7D3] bg-white text-left dark:border-white/10 dark:bg-white/5">
+          <div data-sa-stagger="left" className="mt-8 w-full max-w-3xl rounded-[14px] border-2 border-[#F3E7D3] bg-white text-left dark:border-white/10 dark:bg-white/5">
             {cardKeys.map((key, index) => (
               <div
                 key={key}
