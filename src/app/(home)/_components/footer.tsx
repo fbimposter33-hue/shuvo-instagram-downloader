@@ -36,7 +36,7 @@ export function Footer() {
               </a>
             </p>
           </div>
-          <nav className="flex items-center gap-6">
+          <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
             <a href="/terms" className={footerLinkClass}>
               {t("links.terms")}
             </a>
@@ -50,6 +50,9 @@ export function Footer() {
               className={footerLinkClass}
             >
               {t("links.contact")}
+            </a>
+            <a href={`mailto:${siteConfig.email}`} className={footerLinkClass}>
+              {siteConfig.email}
             </a>
           </nav>
         </div>

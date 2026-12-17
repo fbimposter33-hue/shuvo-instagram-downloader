@@ -11,6 +11,7 @@ export const siteConfig = {
     "Download Instagram reels, videos and photos — fast, free, and no login required. Just paste the URL and download.",
   url: "https://insta.satools.xyz",
   telegram: "https://t.me/shuvon1ss",
+  email: "support@satools.xyz",
 };
 
 export const siteMetadata: Metadata = {

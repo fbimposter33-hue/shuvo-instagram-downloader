@@ -29,7 +29,7 @@ const sections = [
   },
   {
     heading: "Contact",
-    body: "Questions about privacy? Message the developer, Shuvo Ahmed, on Telegram.",
+    body: "Questions about privacy? Email support@satools.xyz or message the developer, Shuvo Ahmed, on Telegram.",
   },
 ];
 
@@ -58,6 +58,12 @@ export default function PrivacyPage() {
               className="font-label font-bold text-[#FF2E7E] hover:underline"
             >
               Telegram @shuvon1ss
+            </a>{" "}
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="font-label font-bold text-[#FF2E7E] hover:underline"
+            >
+              {siteConfig.email}
             </a>
           </p>
         </div>
