@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import {
   Baloo_Da_2 as DisplayFont,
   Hind_Siliguri as LabelFont,
@@ -31,6 +31,10 @@ const hindSiliguri = LabelFont({
 });
 
 export const metadata: Metadata = siteMetadata;
+
+export const viewport: Viewport = {
+  themeColor: "#FF2E7E",
+};
 
 export default async function RootLayout({
   children,

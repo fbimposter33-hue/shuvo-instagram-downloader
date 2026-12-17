@@ -2,14 +2,14 @@ import { Metadata } from "next";
 
 export const siteConfig = {
   name: "SHUVO Insta Downloader",
-  domain: "sa-instagram-downloader.vercel.app",
+  domain: "insta.satools.xyz",
   shortName: "SHUVO Insta",
   creator: "Shuvo Ahmed",
   description:
     "Download Instagram reels, videos and photos — fast, free, and no login required. Just paste the URL and download. By Shuvo Ahmed.",
   ogDescription:
     "Download Instagram reels, videos and photos — fast, free, and no login required. Just paste the URL and download.",
-  url: "https://sa-instagram-downloader.vercel.app",
+  url: "https://insta.satools.xyz",
   telegram: "https://t.me/shuvon1ss",
 };
 
@@ -17,6 +17,9 @@ export const siteMetadata: Metadata = {
   // Absolute base so the generated /opengraph-image URL is absolute —
   // WhatsApp and other messengers ignore relative og:image URLs.
   metadataBase: new URL(siteConfig.url),
+  alternates: {
+    canonical: "/",
+  },
   title: siteConfig.name,
   description: siteConfig.description,
   creator: siteConfig.creator,
@@ -36,13 +39,11 @@ export const siteMetadata: Metadata = {
     creator: siteConfig.creator,
   },
   robots: {
-    index: false,
+    index: true,
     follow: true,
-    nocache: true,
     googleBot: {
       index: true,
-      follow: false,
-      noimageindex: true,
+      follow: true,
       "max-video-preview": -1,
       "max-image-preview": "large",
       "max-snippet": -1,

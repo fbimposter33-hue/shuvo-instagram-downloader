@@ -7,6 +7,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Terms of Service — ${siteConfig.name}`,
   description: `The terms for using ${siteConfig.name}: personal use, respect copyright, public content only.`,
+  alternates: { canonical: "/terms" },
 };
 
 const sections = [
